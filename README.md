@@ -66,10 +66,6 @@ ThreadShield is meticulously engineered for the official Reddit mobile app.
 
 ---
 
-## 📸 Workstation Interface
-
----
-
 ## 🛠️ Installation & Setup (For Moderators)
 
 Installing ThreadShield requires zero technical knowledge. It lives natively inside your subreddit.
