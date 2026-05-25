@@ -1,0 +1,43 @@
+{
+  "$schema": "https://developers.reddit.com/schema/config-file.v1.json",
+  "name": "threadshield",
+  "post": {
+    "dir": "dist/client",
+    "entrypoints": {
+      "default": {
+        "entry": "app.html"
+      }
+    }
+  },
+  "server": {
+    "dir": "dist/server",
+    "entry": "index.cjs"
+  },
+  "menu": {
+    "items": [
+      {
+        "label": "Install ThreadShield Workstation",
+        "description": "Creates the permanent AI Triage console.",
+        "location": ["subreddit"], 
+        "forUserType": "moderator",
+        "endpoint": "/internal/menu/install"
+      }
+    ]
+  },
+  "settings": {
+    "global": {
+      "GEMINI_API_KEY": {
+        "type": "string",
+        "label": "Gemini API Key",
+        "isSecret": true
+      }
+    }
+  },
+  "scripts": {
+    "dev": "vite build --watch",
+    "build": "vite build"
+  },
+  "dev": {
+    "subreddit": "threadshield_dev"
+  }
+}
